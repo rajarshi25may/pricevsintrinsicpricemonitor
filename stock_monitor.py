@@ -18,7 +18,7 @@ import yfinance as yf
 
 
 # ============================================================
-# SETTINGS FROM ENVIRONMENT / GITHUB SECRETS-
+# SETTINGS FROM ENVIRONMENT / GITHUB SECRETS
 # ============================================================
 
 EMAIL_SENDER = os.getenv("EMAIL_SENDER")
